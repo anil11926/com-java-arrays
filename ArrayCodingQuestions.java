@@ -1,4 +1,4 @@
-package com.java.arrays;
+package com.java.oop.arrays;
 
 public class ArrayCodingQuestions {
     public static int findhighestprice(int[] productPrices) {
